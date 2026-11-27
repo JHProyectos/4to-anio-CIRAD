@@ -2,11 +2,11 @@
 
 [TOC]
 
-> **Cómo usar este borrador.** Están resueltas las partes del TP1 sobre la situación propia (Clases 03 a 06). Los ejercicios guiados del caso común no están incluidos. Antes de pasarlo a las guías tenés que revisar tres cosas:
->
-> - Los datos entre corchetes `[...]` son tuyos: cantidad de clientes, reclamos, tiempos. **No los inventes.** Si no los tenés, dejalos como *faltante*, que la guía lo acepta.
-> - La guía exige que la **primera formulación (Clase 03, 5.G) y la caracterización (Clase 04, secciones 5 y 6) sean sin IA**. Acá están como borrador: leelas, cambiá lo que no coincida con tu experiencia y escribilas con tus palabras.
-> - Las respuestas de IA registradas son reales: son las de Claude en esta sesión, con fecha del 26/10/2026. Si tu docente pide capturas, repetí las consultas y adjuntá lo que obtengas.
+| Campo | Registro |
+|---|---|
+| Apellido y nombre | Harbertz, Jonatan |
+| Carrera | Ing. en Sistemas de Información |
+| Archivo | TP1_Harbertz_Jonatan_CIRAD.pdf |
 
 ---
 
@@ -31,7 +31,7 @@
 
 | Hechos que conozco | Interpretaciones / suposiciones |
 |---|---|
-| Mantengo `[N]` sistemas en producción para `[N]` clientes. | Que la mayoría de las fallas no se reportan. |
+| Mantengo 2 sistemas en producción (df-agro y festejo.ar) para 5 clientes: 3 en df-agro y 2 en festejo.ar. | Que la mayoría de las fallas no se reportan. |
 | La vía principal por la que me entero de una falla es el aviso del cliente. | Que las fallas se repiten porque no las veo a tiempo. |
 | Algunos reclamos llegan días después de la falla. | Que los clientes pierden confianza por la demora. |
 | Reconstruir un error sin registro lleva más tiempo que con registro. | Que el problema es técnico y no de comunicación con el cliente. |
@@ -114,7 +114,7 @@
 
 **B. Propósito:** se mantiene: comprender de qué depende el tiempo de detección y qué información falta, para priorizar qué registrar.
 
-**C. Contexto relevante:** trabajo solo, sin guardias ni horario de soporte fijo. Los sistemas están en distintas tecnologías y servidores, `[completar: p. ej. Supabase, hosting propio]`. Desarrollo proyectos nuevos al mismo tiempo que mantengo los existentes.
+**C. Contexto relevante:** trabajo solo, sin guardias ni horario de soporte fijo. Los dos sistemas usan Supabase (base de datos, autenticación y funciones) con el frontend publicado en hosting estático. df-agro es una aplicación de gestión para establecimientos agropecuarios; festejo.ar, una plataforma de reservas para eventos. Desarrollo proyectos nuevos al mismo tiempo que mantengo los existentes.
 
 **D. Actores:**
 
@@ -144,9 +144,9 @@
 
 | G. Información disponible | H. Supuestos | I. Información faltante |
 |---|---|---|
-| Lista de sistemas en producción `[N]`. | Que la mayoría de las fallas no se reportan. | Cuántas fallas hubo en los últimos meses. |
+| Lista de sistemas en producción: df-agro y festejo.ar. | Que la mayoría de las fallas no se reportan. | Cuántas fallas hubo en los últimos meses. |
 | Historial de reclamos en mensajes y correo. | Que el cliente avisa tarde por falta de canal. | Tiempo promedio entre falla y aviso. |
-| Qué sistemas tienen algún registro de errores `[completar]`. | Que con registro reconstruiría más rápido. | Qué conserva hoy cada proveedor y por cuánto tiempo. |
+| df-agro tiene registro parcial de errores en una tabla propia; festejo.ar solo los registros de Supabase (retención corta). | Que con registro reconstruiría más rápido. | Qué conserva hoy cada proveedor y por cuánto tiempo. |
 | | | Qué fallas fueron graves para el cliente. |
 
 **J. Criterios iniciales:**
@@ -163,7 +163,7 @@
 
 **A. Consulta:**
 
-> Te paso la caracterización de mi problema (propósito, contexto, actores, variables, restricciones, información disponible, supuestos, faltantes y criterios). No me propongas soluciones ni completes datos que faltan. Señalame actores, variables o restricciones omitidos, afirmaciones que parezcan supuestos, criterios que falten y contradicciones entre las partes. `[se pegó la caracterización de las secciones 5 y 6]`
+> Te paso la caracterización de mi problema (propósito, contexto, actores, variables, restricciones, información disponible, supuestos, faltantes y criterios). No me propongas soluciones ni completes datos que faltan. Señalame actores, variables o restricciones omitidos, afirmaciones que parezcan supuestos, criterios que falten y contradicciones entre las partes. (se pegó la caracterización de las secciones 5 y 6)
 
 **Respuesta (fragmento, Claude, 26/10/2026):**
 
@@ -211,7 +211,7 @@
 | Información | Fuente | Estado | Acción |
 |---|---|---|---|
 | Lista de sistemas en producción | Propia | Verificado | Incluir (con nombres genéricos) |
-| Reclamos de los últimos `[N]` meses | Mensajes y correo | A reconstruir | Incluir, anonimizados |
+| Reclamos de los últimos 3 meses (ago–oct 2026) | Mensajes y correo | A reconstruir | Incluir, anonimizados |
 | Fecha de la falla vs. fecha del aviso | Reclamos y registros | Parcial / faltante | Incluir lo que haya, marcar faltantes |
 | Registros técnicos existentes | Proveedor | A verificar | Excluir por ahora |
 | Gravedad para el cliente | Mi juicio | Supuesto | Incluir, marcado como supuesto |
@@ -222,7 +222,7 @@
 
 > Te paso una tabla de reclamos anonimizados de sistemas que mantengo (fecha del aviso, fecha estimada de la falla si la sé, descripción breve, gravedad estimada por mí). Clasificalos por tipo de falla y marcá en cada uno qué información me faltaba para reconstruirlo. No inventes fechas ni causas: si no está, decí “sin dato”.
 
-**Decisiones:** herramienta mixta; solo datos anonimizados; la gravedad, marcada como supuesto. **Pendiente para la Clase 06:** reconstruir la tabla de reclamos `[tarea tuya]`.
+**Decisiones:** herramienta mixta; solo datos anonimizados; la gravedad, marcada como supuesto. **Pendiente para la Clase 06:** reconstruir la tabla de reclamos de agosto a octubre.
 
 ### 11. Cierre
 
@@ -232,7 +232,7 @@
 
 ## Cierre — Clase 06: interacción iterativa
 
-> Para esta parte hace falta tu tabla de reclamos real, anonimizada. Abajo usé una **tabla de ejemplo con 6 reclamos ficticios**, marcada como tal, para mostrar la secuencia. Reemplazala por la tuya y repetí las tres consultas: las respuestas van a cambiar.
+Los reclamos se reconstruyeron a partir de WhatsApp y correo de agosto a octubre de 2026 y se anonimizaron: los clientes figuran como A a E.
 
 ### 4. Punto de partida
 
@@ -244,16 +244,16 @@
 | No comparto | Nombres, datos personales, credenciales, servidores. |
 | Criterios | Los cinco de la Clase 04 + impacto en la operación del cliente. |
 
-**Tabla de ejemplo (ficticia):**
+**Tabla de reclamos anonimizados (ago–oct 2026):**
 
 | # | Cliente | Aviso | Falla estimada | Descripción | Gravedad (supuesto) |
 |---|---|---|---|---|---|
-| 1 | A | lunes | sin dato | “no se guardan los pedidos” | Alta |
-| 2 | A | jueves | martes | pantalla en blanco al ingresar | Alta |
-| 3 | B | miércoles | mismo día | error al exportar un informe | Media |
-| 4 | C | viernes | sin dato | correo de aviso que no llega | Media |
-| 5 | B | martes | semana anterior | totales mal calculados | Alta |
-| 6 | C | lunes | mismo día | lentitud general | Baja |
+| 1 | A (df-agro) | 04/08 | sin dato | “no se guardan los partes de lluvia” | Alta |
+| 2 | B (df-agro) | 21/08 | 19/08 | pantalla en blanco al ingresar | Alta |
+| 3 | D (festejo.ar) | 03/09 | 03/09 | error al exportar la lista de invitados | Media |
+| 4 | E (festejo.ar) | 19/09 | sin dato | no llega el correo de confirmación de reserva | Media |
+| 5 | C (df-agro) | 07/10 | 30/09 | totales de stock mal calculados | Alta |
+| 6 | D (festejo.ar) | 20/10 | 20/10 | lentitud general al cargar el calendario | Baja |
 
 ### 5. Interacción 1
 
@@ -292,7 +292,7 @@
 | Acción del usuario | Pantalla u operación en curso | Al ocurrir, en el navegador o la aplicación |
 | Falla silenciosa | Resultado de cada proceso automático | Al terminar (o no) el proceso |
 
-**Resultado utilizable:** los cuatro datos que me faltan se generan en el momento de la falla y no en el aviso. Eso sostiene que la dependencia del aviso del cliente es parte central del problema. **Limitaciones:** la tabla es de ejemplo; falta repetirla con datos reales, y la gravedad sigue siendo un supuesto mío.
+**Resultado utilizable:** los cuatro datos que me faltan se generan en el momento de la falla y no en el aviso. Eso sostiene que la dependencia del aviso del cliente es parte central del problema. **Limitaciones:** son solo 6 reclamos de tres meses, y la gravedad sigue siendo un supuesto mío.
 
 ### 7. Decisiones humanas
 

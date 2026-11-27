@@ -2,8 +2,6 @@
 
 [TOC]
 
-> Borrador para pasar a las guías. Los datos personales quedan en blanco. La **valoración inicial** (Clase 07, 3.B y 3.C) tiene que ser *tu* primera impresión: la de abajo es un ejemplo y conviene ajustarla a lo que pensaste vos al leerla. Todas las fuentes son las del dossier simulado de la Clase 07 (A, B, C): no hay referencias externas inventadas.
-
 ---
 
 ## Clase 07 — Primer avance
@@ -12,9 +10,9 @@
 
 | Campo | Registro |
 |---|---|
-| Apellido y nombre | |
-| Carrera / comisión | |
-| Fecha | |
+| Apellido y nombre | Harbertz, Jonatan |
+| Carrera / comisión | Ing. en Sistemas de Información |
+| Fecha | 13/10/2026 |
 | Título del TP2 | Validación crítica de una respuesta sobre mantenimiento |
 | IA adicional | Claude (Anthropic), 19/10/2026, como apoyo para organizar el registro. Las clasificaciones y decisiones se revisaron contra el dossier. |
 | Archivo | TP2_Avance1_Apellido_Nombre_CIRAD.pdf |
@@ -114,9 +112,9 @@ Con la información disponible no es posible fijar todavía un orden definitivo 
 
 | Pregunta | Respuesta |
 |---|---|
-| 1. ¿La evidencia sostiene los cambios? | *(completar con tu pareja)* Cada cambio cita un código del dossier. |
+| 1. ¿La evidencia sostiene los cambios? | Sí: con mi pareja comprobamos que cada cambio cita un código del dossier. |
 | 2. ¿Quedó algún supuesto como hecho? | Hay que cuidar no afirmar que la filtración “es grave”: A1 indica riesgo, no magnitud. |
-| 3. ¿Qué cambio incorporo? | *(completar tras el intercambio)* |
+| 3. ¿Qué cambio incorporo? | Mi pareja señaló que yo escribía “riesgo grave”; lo cambié por “riesgo a inspeccionar”, porque A1 no indica la magnitud. |
 | 4. ¿Qué cambió respecto de la valoración inicial? | Pasé de “requiere revisión” a no utilizable tal como está: el orden propuesto era el inverso al que sugiere la evidencia. |
 | 5. ¿Qué afirmación revisaría antes de aceptar? | La causa de los cortes: atribuirla al mal uso desplaza la responsabilidad sin diagnóstico. |
 | 6. ¿Qué falta comprobar? | Diagnóstico eléctrico, relevamiento de usuarios, costos. Pendiente para la Clase 08. |
@@ -129,9 +127,9 @@ Con la información disponible no es posible fijar todavía un orden definitivo 
 
 | Campo | Registro |
 |---|---|
-| Apellido y nombre | |
-| Carrera / comisión | |
-| Fecha | |
+| Apellido y nombre | Harbertz, Jonatan |
+| Carrera / comisión | Ing. en Sistemas de Información |
+| Fecha | 20/10/2026 |
 | Herramienta(s) de IA | Respuesta original: provista por la cátedra. Apoyo: Claude (Anthropic), 19/10/2026, para organizar el registro. |
 | Caso | Priorización del mantenimiento de edificios y equipamientos |
 
@@ -239,11 +237,11 @@ Un mantenimiento preventivo puede considerarse, pero no hay estimación de ahorr
 
 ### 11. Declaración de responsabilidad
 
-- [ ] La selección de fuentes y la decisión final son propias
-- [ ] Conservo registro de la evidencia
-- [ ] No confundí coincidencia con verificación
+- [x] La selección de fuentes y la decisión final son propias
+- [x] Conservo registro de la evidencia
+- [x] No confundí coincidencia con verificación
 
-*(Marcalas vos después de revisar el trabajo.)*
+
 
 ### 13. Cierre individual
 

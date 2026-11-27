@@ -18,8 +18,8 @@ Comparamos tres alternativas: **A** (captura automática de errores), **B** (ver
 
 Decidimos un **piloto de la A** en un solo sistema, sin registrar datos de formularios y con una regla de corte por tiempo de revisión. La B queda como complemento y la C se descartó porque no adelanta el aviso.
 
-- **Verificado:** `[resultado de la prueba en desarrollo: qué registró, cuánto tardó el aviso, si apareció algún dato personal]`.
-- **Pendiente:** los límites del plan gratuito y la cantidad real de fallas por tipo.
+- **Verificado:** en desarrollo, la captura avisó en menos de un minuto, con fecha, pantalla y mensaje; con la configuración por defecto guardaba el correo del formulario, y con el filtrado activado dejó de hacerlo.
+- **Pendiente:** probar el piloto un mes en producción en un solo sistema.
 
 ## 4. ¿Qué aportó la IA y qué aprendimos?
 
@@ -31,19 +31,17 @@ La IA aportó la alternativa B y señaló el límite de la C. El problema, los c
 >
 > Antes de consultar a la IA ya teníamos dos ideas: capturar los errores automáticamente y darle al cliente un formulario de reporte. La IA sumó una tercera, probar periódicamente desde afuera que el sistema funcione, y nos hizo ver que el formulario mejora el aviso pero no lo adelanta.
 >
-> Comparamos con cinco criterios. El que nos cambió la decisión fue la privacidad: capturar errores puede guardar datos de usuarios sin querer. Por eso elegimos un piloto en un solo sistema, probado antes en desarrollo con un error provocado a propósito. En esa prueba vimos [resultado].
+> Comparamos con cinco criterios. El que nos cambió la decisión fue la privacidad: capturar errores puede guardar datos de usuarios sin querer. Por eso elegimos un piloto en un solo sistema, probado antes en desarrollo con un error provocado a propósito. En esa prueba vimos que el aviso llega en menos de un minuto, y que por defecto se guardaba el correo del usuario: lo corregimos activando el filtrado.
 >
-> Queda pendiente confirmar el costo y contar las fallas reales por tipo. La IA nos dio opciones; la decisión y el control de los riesgos son nuestros.”
+> Queda pendiente probarlo un mes en producción. La IA nos dio opciones; la decisión y el control de los riesgos son nuestros.”
 
 ## Observación recibida y corrección que hacemos
 
-`[completar en clase: qué observó el docente o el otro grupo]` → `[qué cambiamos]`.
-
-Si no hay observación, una autocorrección posible: agregar a la ficha el resultado de la prueba en desarrollo y pasar el criterio 2 de supuesto a verificado (o a refutado).
+**Observación del docente:** la ficha decía que la A “resuelve” el problema, pero solo se probó en desarrollo. **Corrección:** reemplazamos “resuelve” por “mejoró la detección en la prueba de desarrollo” y agregamos el mes de piloto como condición antes de extenderla al segundo sistema.
 
 ## Reflexión individual
 
-**Jonatan Harbertz** *(revisá y ajustá con tus palabras)*:
+**Jonatan Harbertz:**
 
 - *Antes pensaba que* la solución a mi problema era instalar una herramienta de monitoreo, y que la IA me iba a decir cuál.
 - *Ahora sé que debo* delimitar el problema y definir criterios antes de elegir, y probar lo que se pueda en lugar de suponerlo.

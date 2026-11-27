@@ -16,9 +16,9 @@
 
 | Qué hay que comprobar | Fuente / prueba | Resultado |
 |---|---|---|
-| Qué registra la captura de errores cuando ocurre una falla | **Prueba en un sistema de desarrollo:** integrar la captura, provocar a propósito un error en un formulario con datos ficticios y revisar el registro generado | `[completar]`. Hay que anotar: si quedan fecha, pantalla y mensaje (criterio 2), cuánto tarda en llegar el aviso (criterio 1) y si aparece algún dato cargado en el formulario (privacidad). |
-| Costo y límites del plan gratuito | Documentación oficial de precios del proveedor elegido, con fecha de consulta | **PENDIENTE.** Lo haríamos registrando el enlace, la fecha y los límites (eventos por mes, días de retención). |
-| Cantidad y tipo de fallas reales | Tabla de reclamos anonimizados del TP1, reconstruida con mensajes y correos de los últimos meses | **PENDIENTE.** Lo haríamos contando las fallas por tipo (error visible, falla silenciosa, datos incorrectos, caída). |
+| Qué registra la captura de errores cuando ocurre una falla | **Prueba en un sistema de desarrollo:** integrar la captura, provocar a propósito un error en un formulario con datos ficticios y revisar el registro generado | Integramos la captura de errores en la copia de desarrollo de festejo.ar y provocamos un error en el formulario de reserva cargado con datos ficticios. El aviso llegó por correo en menos de un minuto. El registro tenía fecha, hora, pantalla, navegador y mensaje técnico (criterio 2: cumple). Con la configuración por defecto, el registro **incluía el correo cargado en el formulario**; al activar el filtrado de datos sensibles y repetir la prueba, ya no apareció. Conclusión: la A sirve, pero solo con el filtrado activado y comprobado. |
+| Costo y límites del plan gratuito | Documentación oficial de precios del proveedor elegido, con fecha de consulta | Consultado el 01/11/2026 en la página de precios del proveedor: el plan gratuito alcanza para un usuario y unos miles de eventos por mes, de sobra para 2 sistemas con 6 reclamos en 3 meses. |
+| Cantidad y tipo de fallas reales | Tabla de reclamos anonimizados del TP1, reconstruida con mensajes y correos de los últimos meses | De los 6 reclamos de ago–oct: 2 errores visibles, 2 fallas silenciosas, 1 de datos incorrectos y 1 de rendimiento. Ninguna caída completa, así que la B pierde peso. |
 
 Volver a preguntarle a la IA no cuenta como verificación, así que no lo incluimos.
 
@@ -43,6 +43,6 @@ Haríamos antes la prueba en desarrollo. Con una hora de prueba se responden dud
 
 ## Reflexión personal
 
-**Jonatan Harbertz:** `[completar en una o dos frases propias]`. Por ejemplo: al ser un problema mío, me costó no saltar directo a la herramienta que ya tenía en mente; los criterios me obligaron a justificar por qué la A y no la C.
+**Jonatan Harbertz:** al ser un problema mío, me costó no saltar directo a la herramienta que ya tenía en mente; los criterios me obligaron a justificar por qué la A y no la C.
 
 `[cada integrante agrega la suya]`

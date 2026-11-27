@@ -4,7 +4,7 @@
 
 ## Grupo / integrantes
 
-`[completar]`
+Jonatan Harbertz, Wilfer Florentin y Tomas Acosta — Herramienta de IA: Claude (Anthropic).
 
 ## 1. ¿Qué problema abordamos?
 
@@ -47,6 +47,16 @@ La IA aportó la alternativa B y señaló el límite de la C. El problema, los c
 - *Ahora sé que debo* delimitar el problema y definir criterios antes de elegir, y probar lo que se pueda en lugar de suponerlo.
 - *La próxima vez mejoraré* juntando los datos reales (cuántas fallas, de qué tipo) antes de comparar alternativas.
 
-`[cada integrante agrega sus tres frases]`
+**Wilfer Florentin:**
+
+- *Antes pensaba que* si la IA proponía alternativas bien redactadas, ya estaban comparadas y alcanzaba con elegir la que sonara mejor.
+- *Ahora sé que debo* fijar los criterios antes de comparar y revisar qué puede salir mal con cada opción, como pasó con la privacidad.
+- *La próxima vez mejoraré* preguntando desde el principio qué datos de personas toca la solución, aunque el problema parezca solo técnico.
+
+**Tomas Acosta:**
+
+- *Antes pensaba que* verificar era volver a preguntarle a la IA o buscar si otra fuente decía lo mismo.
+- *Ahora sé que debo* buscar una prueba concreta y barata que pueda contradecir lo que suponemos, como el error provocado en desarrollo.
+- *La próxima vez mejoraré* diseñando esa prueba al principio del trabajo, y no después de haber elegido la alternativa.
 
 **Entrega final:** ficha del 26/10 + complemento del 02/11 + la corrección de arriba + las reflexiones individuales.

@@ -4,7 +4,7 @@
 
 ## Grupo / integrantes
 
-`[completar]`
+Jonatan Harbertz, Wilfer Florentin y Tomas Acosta — Herramienta de IA: Claude (Anthropic).
 
 ## 1. Revisamos la ficha: ¿qué mejoramos del problema o de los criterios?
 
@@ -45,4 +45,6 @@ Haríamos antes la prueba en desarrollo. Con una hora de prueba se responden dud
 
 **Jonatan Harbertz:** al ser un problema mío, me costó no saltar directo a la herramienta que ya tenía en mente; los criterios me obligaron a justificar por qué la A y no la C.
 
-`[cada integrante agrega la suya]`
+**Wilfer Florentin:** como el problema no era mío, al principio me parecía que bastaba con la idea de la IA; recién al sumar la privacidad como criterio entendí que la mejor alternativa en el papel podía ser la más riesgosa.
+
+**Tomas Acosta:** me sorprendió que una prueba de una hora con datos ficticios mostrara algo que ninguna respuesta de la IA había anticipado: que por defecto se guardaba el correo del formulario.

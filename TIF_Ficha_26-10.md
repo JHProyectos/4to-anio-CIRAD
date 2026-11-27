@@ -3,7 +3,7 @@
 
 ## Grupo / integrantes
 
-Jonatan Harbertz — Herramienta de IA: Claude (Anthropic).
+Jonatan Harbertz, Wilfer Florentin y Tomas Acosta — Herramienta de IA: Claude (Anthropic).
 
 ## 1. Problema en una oración
 

@@ -1,9 +1,9 @@
 # Ficha TP3 reducido / inicio del TIF — Encuentro E1 (26/10/2026)
 
 
-## Grupo / integrantes
+## Integrante
 
-Jonatan Harbertz, Wilfer Florentin y Tomas Acosta — Herramienta de IA: Claude (Anthropic).
+Jonatan Harbertz (trabajo individual) — Herramienta de IA: Claude (Anthropic).
 
 ## 1. Problema en una oración
 
@@ -33,16 +33,16 @@ Un desarrollador independiente que mantiene varios sistemas web en producción s
 
 *Origen:* A y C ya aparecían como “soluciones anticipadas” en el TP1, antes de consultar. La IA aportó la B y señaló el límite de la C. Las alertas por correo y el panel de salud son **variantes** de A o B, no alternativas nuevas.
 
-## 5. ¿Qué alternativa elegimos y por qué?
+## 5. ¿Qué alternativa elijo y por qué?
 
-Elegimos, **en forma provisoria**, la **A (captura automática de errores)**, empezando por un solo sistema como piloto. Es la única que mejora a la vez el criterio 1 (detección) y el criterio 2 (información para reconstruir). En el TP1 se vio que los cuatro datos que faltaban se generan en el momento de la falla, y solo la A los captura ahí.
+Elijo, **en forma provisoria**, la **A (captura automática de errores)**, empezando por un solo sistema como piloto. Es la única que mejora a la vez el criterio 1 (detección) y el criterio 2 (información para reconstruir). En el TP1 se vio que los cuatro datos que faltaban se generan en el momento de la falla, y solo la A los captura ahí.
 
-La B queda como complemento para las caídas completas. Descartamos la C como solución principal: mejora el aviso, pero no lo adelanta.
+La B queda como complemento para las caídas completas. Descarto la C como solución principal: mejora el aviso, pero no lo adelanta.
 
-## 6. ¿Qué riesgo o dato debemos verificar fuera de la IA?
+## 6. ¿Qué riesgo o dato debo verificar fuera de la IA?
 
 - **Dato:** cuántas fallas hay por mes y de qué tipo, con la tabla real de reclamos anonimizados del TP1. Si la mayoría son caídas completas, la B pesa más.
 - **Riesgo:** que la captura registre datos personales de los usuarios (formularios, correos). Hay que revisar en una prueba qué guarda exactamente cada error.
 - **Dato:** el costo y los límites del plan gratuito de la herramienta de captura que se use, según la documentación oficial del proveedor.
 
-**Entrega:** conservamos la consulta y la herramienta utilizada. No hay datos de clientes. Nada está verificado todavía: el 02/11 completamos la comprobación sobre esta misma ficha.
+**Entrega:** conservo la consulta y la herramienta utilizada. No hay datos de clientes. Nada está verificado todavía: el 02/11 completo la comprobación sobre esta misma ficha.

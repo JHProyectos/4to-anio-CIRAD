@@ -185,6 +185,6 @@ Además conservo la **dependencia entre problemas** como regla de orden (no repa
 
 ## 11. Puesta en común en tríos
 
-**Frase de síntesis del grupo:** la IA puede proponer criterios y opciones, pero el orden de las prioridades y la responsabilidad por sus consecuencias no se delegan.
+**Frase de síntesis:** no registré la frase del grupo en la clase. La mía es: la IA puede proponer criterios y opciones, pero el orden de las prioridades y la responsabilidad por sus consecuencias no se delegan.
 
 **Justificación individual:** para este problema, la modalidad más adecuada es la Co-Inteligencia. Es la única en la que los criterios fueron míos, la IA mostró lo que me faltaba (graduar la seguridad, el riesgo de usar el costo como desempate) y la propuesta final quedó condicionada a datos reales. La delegación dio un orden que parecía correcto, pero sin respaldo.

@@ -15,7 +15,7 @@
 | Fecha | 13/10/2026 |
 | Título del TP2 | Validación crítica de una respuesta sobre mantenimiento |
 | IA adicional | Claude (Anthropic), 19/10/2026, como apoyo para organizar el registro. Las clasificaciones y decisiones se revisaron contra el dossier. |
-| Archivo | TP2_Avance1_Apellido_Nombre_CIRAD.pdf |
+| Archivo | TP2_Avance1_Harbertz_Jonatan_CIRAD.pdf |
 
 ### 3. Leer y detectar hallazgos
 
@@ -217,7 +217,7 @@ Con la información disponible no es posible fijar todavía un orden definitivo 
 | A. Parte de incidencias del ejercicio | Cátedra CIRAD (material simulado) | No consignada | Dossier Clase 07, A1–A3 |
 | B. Pauta de priorización del ejercicio | Cátedra CIRAD (material simulado) | No consignada | Dossier Clase 07, B1–B2 |
 | C. Nota administrativa del ejercicio | Cátedra CIRAD (material simulado) | No consignada | Dossier Clase 07, C1–C3 |
-| Avance 1 del TP2 | Estudiante | Clase 07 | TP2_Avance1_Apellido_Nombre_CIRAD.pdf |
+| Avance 1 del TP2 | Estudiante | Clase 07 | TP2_Avance1_Harbertz_Jonatan_CIRAD.pdf |
 
 ### 10. Ajuste y decisión humana
 

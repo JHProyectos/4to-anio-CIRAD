@@ -1,12 +1,9 @@
 # Ficha TP3 reducido / inicio del TIF — Encuentro E1 (26/10/2026)
 
-> **Problema reutilizado:** el del TP1 de Jonatan Harbertz, *errores en producción que se detectan tarde*, llevado al trabajo en grupo, como recomienda la guía. La estructura sigue los ejemplos resueltos del docente: alternativas con mecanismos distintos, variantes separadas, preferencia provisoria y verificación pendiente.
->
-> La consulta del punto 3 se hizo de verdad a Claude el 26/10/2026, y el fragmento registrado es su respuesta.
 
 ## Grupo / integrantes
 
-`[completar]` — Herramienta de IA: Claude (Anthropic).
+Jonatan Harbertz — Herramienta de IA: Claude (Anthropic).
 
 ## 1. Problema en una oración
 
